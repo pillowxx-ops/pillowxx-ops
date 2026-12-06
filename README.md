@@ -1,4 +1,4 @@
-<h1 align="center">🦊 Merhaba, ben Buğra Can</h1>
+<h1 align="center">Merhaba, ben Buğra Can</h1>
 
 <p align="center">
   MKÜ'de Yönetim Bilişim Sistemleri öğrencisiyim. Siber güvenlik, yazılım geliştirme ve yapay zekâ ile ilgileniyorum;<br>
