@@ -1,0 +1,29 @@
+name: Yılan animasyonu
+
+on:
+  schedule:
+    - cron: "0 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  uret:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Katkı takviminden yılanı üret
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake-light.svg?color_snake=#b13e53&color_dots=#e6e9ef,#a7f070,#38b764,#257179,#29366f
+            dist/snake-dark.svg?color_snake=#ffcd75&color_dots=#1a1c2c,#29366f,#3b5dc9,#41a6f6,#73eff7
+      - name: output dalına gönder
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
