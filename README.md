@@ -1,7 +1,8 @@
-<h1 align="center">🦊 Merhaba, ben {{AD}}</h1>
+<h1 align="center">🦊 Merhaba, ben Buğra Can</h1>
 
 <p align="center">
-  {{TANITIM_CUMLESI_TR}}
+  MKÜ'de Yönetim Bilişim Sistemleri öğrencisiyim. Siber güvenlik, yazılım geliştirme ve yapay zekâ ile ilgileniyorum;<br>
+  boş zamanlarımda günlük hayatımı kolaylaştıran küçük araçlar yazıyorum.
 </p>
 
 <p align="center">
@@ -50,11 +51,9 @@
 
 ## 🇬🇧 In English
 
-{{TANITIM_CUMLESI_EN}}
+I'm Buğra Can, a Management Information Systems student at MKU, interested in cybersecurity, software development and AI. I build small tools that make my own day easier:
 
 - **[Tilki Göstergesi](https://github.com/pillowxx-ops/tilki-gostergesi)**: a pixel-art desktop gauge with a fox that shows Claude usage limits (PowerShell + WPF).
 - **[Satranç Bulmaca Widget'ı](https://github.com/pillowxx-ops/satranc-uygulamasi)**: an always-on-top chess puzzle widget with daily streaks and Stockfish game analysis (Python + PySide6).
 - **[İndirim Avcısı](https://github.com/pillowxx-ops/indirim-avcisi)**: a Telegram bot that tracks Steam and Epic game prices, running entirely on GitHub Actions.
 - **[Tilki Bildirimi](https://github.com/pillowxx-ops/tilki-bildirim)**: a Claude Code Stop hook that pings your phone when a long task finishes.
-
-{{ILETISIM}}
