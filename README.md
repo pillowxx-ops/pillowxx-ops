@@ -1,7 +1,7 @@
 <h1 align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-    <img src="assets/banner-light.svg" width="100%" alt="Merhaba, ben Buğra Can">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pillowxx-ops/pillowxx-ops/main/assets/banner-dark.svg">
+    <img src="https://raw.githubusercontent.com/pillowxx-ops/pillowxx-ops/main/assets/banner-light.svg" width="100%" alt="Merhaba, ben Buğra Can">
   </picture>
 </h1>
 
@@ -20,8 +20,8 @@
 
 <h2>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/heading-projeler-dark.svg">
-    <img src="assets/heading-projeler-light.svg" height="40" alt="Projelerim">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pillowxx-ops/pillowxx-ops/main/assets/heading-projeler-dark.svg">
+    <img src="https://raw.githubusercontent.com/pillowxx-ops/pillowxx-ops/main/assets/heading-projeler-light.svg" height="40" alt="Projelerim">
   </picture>
 </h2>
 
@@ -61,15 +61,15 @@
 
 <h2>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/heading-istatistik-dark.svg">
-    <img src="assets/heading-istatistik-light.svg" height="40" alt="İstatistikler">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pillowxx-ops/pillowxx-ops/main/assets/heading-istatistik-dark.svg">
+    <img src="https://raw.githubusercontent.com/pillowxx-ops/pillowxx-ops/main/assets/heading-istatistik-light.svg" height="40" alt="İstatistikler">
   </picture>
 </h2>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
-    <img src="assets/stats-light.svg" width="100%" alt="GitHub istatistikleri: commit, repo, sürüm sayıları ve kullanılan diller">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pillowxx-ops/pillowxx-ops/main/assets/stats-dark.svg">
+    <img src="https://raw.githubusercontent.com/pillowxx-ops/pillowxx-ops/main/assets/stats-light.svg" width="100%" alt="GitHub istatistikleri: commit, repo, sürüm sayıları ve kullanılan diller">
   </picture>
 </p>
 
@@ -82,8 +82,8 @@
 
 <h2>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/heading-english-dark.svg">
-    <img src="assets/heading-english-light.svg" height="40" alt="In English">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pillowxx-ops/pillowxx-ops/main/assets/heading-english-dark.svg">
+    <img src="https://raw.githubusercontent.com/pillowxx-ops/pillowxx-ops/main/assets/heading-english-light.svg" height="40" alt="In English">
   </picture>
 </h2>
 
