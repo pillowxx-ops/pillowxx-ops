@@ -57,6 +57,17 @@
       <p><code>Python</code> <code>Claude Code</code> <code>ntfy</code></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/pillowxx-ops/tilki-proxy">Tilki Proxy</a></h3>
+      <a href="https://github.com/pillowxx-ops/tilki-proxy">
+        <img src="https://raw.githubusercontent.com/pillowxx-ops/tilki-proxy/main/docs/ekran.jpg" alt="Tilki Proxy ekran görüntüsü" width="40%">
+      </a>
+      <p>Telefonun internetini yerel ağdaki cihazlarla paylaşan Android proxy uygulaması: tek portta HTTP/HTTPS ve SOCKS5.</p>
+      <p><code>Kotlin</code> <code>Android</code> <code>SOCKS5</code></p>
+    </td>
+    <td width="50%" valign="top"></td>
+  </tr>
 </table>
 
 <h2>
@@ -93,5 +104,6 @@ I'm Buğra Can, a Management Information Systems student at MKU, interested in c
 - **[Satranç Bulmaca Widget'ı](https://github.com/pillowxx-ops/satranc-uygulamasi)**: an always-on-top chess puzzle widget with daily streaks and Stockfish game analysis (Python + PySide6).
 - **[İndirim Avcısı](https://github.com/pillowxx-ops/indirim-avcisi)**: a Telegram bot that tracks Steam and Epic game prices, running entirely on GitHub Actions.
 - **[Tilki Bildirimi](https://github.com/pillowxx-ops/tilki-bildirim)**: a Claude Code Stop hook that pings your phone when a long task finishes.
+- **[Tilki Proxy](https://github.com/pillowxx-ops/tilki-proxy)**: an Android app that shares your phone's connection with devices on the local network through an HTTP/HTTPS and SOCKS5 proxy (Kotlin).
 
 <sub>Bu sayfadaki piksel görseller <a href="scripts/pixel.py">scripts/pixel.py</a> ile üretilir ve GitHub Actions ile her gün yenilenir.</sub>
